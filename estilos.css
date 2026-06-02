@@ -1,0 +1,49 @@
+body {
+    width: 800px;
+    background-color: rgb(190, 243, 245);
+    font-size: 16px;
+}
+
+nav {
+    background-color: cadetblue;
+    display: flow-root;
+    padding: 10px;
+
+    #imagen {
+        display: inline-block;
+        float: left;
+        width: 100px;
+        height: 60.41;
+    }
+
+    img {
+        width: 100px;
+        height: 60.41px;
+    }
+
+    & ul {
+        margin: 0;
+        padding: 0;
+        float: left;
+        list-style-type: none;
+        width: 680px; /* 780px (body) - 100px (imagen) = 700px */
+    }
+
+    & li {
+        display: inline-block;
+        padding: 0 10px;
+        width: 90px;
+        margin-left: 10px;
+        background-color: aquamarine;
+        float: left;
+        line-height: 60.41px;
+    }
+
+    a {
+        text-decoration: none;
+    }
+
+    #sesion {
+        float: right;
+    }
+}
